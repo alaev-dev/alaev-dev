@@ -1,33 +1,14 @@
-## Hi there 👋
+## Konstantin Alaev
 
-I'm Konstantin Alaev, a Backend Team Lead with 7+ years of experience building high-load systems.
+Backend & AI engineer, 8+ years in fintech and payments. Team lead at a Swiss payments company; before that Sber and X5 Tech.
 
-### 🔭 What I'm working on
-- Leading development - a high-load data processing service with 99.95% availability
+I build backends where downtime costs money (Kafka, PostgreSQL, Go, Kotlin) and LLM tools that work on real payment data.
 
-### 🌱 Currently learning
-- Go programming language and its ecosystem
-- Modern frontend development
+- Built an LLM tool in production that diagnoses failed payments; card data is masked before it reaches the model
+- Designed a RAG assistant on GigaChat and pgvector at Sber
+- Took an analytics query from 60 s to 300 ms (200x) at X5 Tech
+- Moved a Kafka integration service from 99.3% to 99.95% availability at Sber
 
-### 💼 Professional highlights
-- Boosted system availability from 99.5% to 99.95%
-- Reduced technical debt by 46%
-- Implemented weekly release cycles for faster delivery
-- Expert in Java, Spring Boot, PostgreSQL, Kafka, Kubernetes
+Most of my code is written with Claude Code, and my team runs an AI reviewer on every pull request.
 
-### 💬 Ask me about
-- High-load backend systems and performance optimization
-- Java enterprise development and Spring framework
-- Team leadership and engineering practices
-- Microservices architecture and DDD
-
-### 📫 How to reach me
-- Telegram: @alaev_dev
-- Email: alaevdev@gmail.com
-
-### ⚡ Tech stack
-`Java` `Go` `Spring Boot` `PostgreSQL` `Kafka` `Kubernetes` `Docker` `React`
-
----
-
-*Always learning, always building* 🚀
+Telegram: [@alaev_dev](https://t.me/alaev_dev) · [LinkedIn](https://www.linkedin.com/in/konstantin-alaev/)
